@@ -1,0 +1,54 @@
+:: StoryTitle
+space trail
+
+
+:: StoryData
+{
+  "ifid": "868CC74D-5183-489E-A40C-B0353D2CEBE5",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "#1",
+  "tag-colors": {
+    "img": "purple"
+  },
+  "zoom": 1
+}
+
+
+:: #1 {"position":"900,350","size":"100,100"}
+[[Press start]]
+
+
+:: Examine the ship’s communications, power reserves, and emergency equipment before beginning the survey. {"position":"975,775","size":"100,100"}
+
+
+
+:: Follow the faint underground signal that appeared briefly on your scanner after touchdown. {"position":"700,775","size":"100,100"}
+
+
+
+:: Perform a systems check on the Hera {"position":"1100,775","size":"100,100"}
+
+
+
+:: Press start {"position":"900,475","size":"100,100"}
+<img src="1.png">
+Your scout ship, Hera, has successfully landed on the surface of Kestrel-9. Initial scans confirm the planet contains unusual mineral formations and unexplained energy signatures. Before the main survey mission can begin, you must establish a basic understanding of the surrounding area and determine the safest direction for exploration.
+
+The planet is completely unknown. Environmental conditions, terrain stability, and potential hazards remain unverified. Your first decisions will shape the course of the expedition and determine how prepared you are for whatever lies beyond the [[landing zone.]]
+
+
+:: Track the distant thermal anomaly detected during landing {"position":"850,775","size":"100,100"}
+
+
+
+:: landing zone. {"position":"900,600","size":"100,100"}
+Conduct an initial survey of the landing area and choose how to begin the exploration of Kestrel-9.
+Scan the nearby glass plains for environmental data
+Use your suit sensors to analyze terrain composition, atmospheric conditions, and unusual readings around the landing zone.
+Inspect the obsidian spires visible on the horizon
+Travel toward the towering rock formations to investigate possible mineral deposits and energy activity.
+[[Perform a systems check on the Hera]]
+[[Examine the ship’s communications, power reserves, and emergency equipment before beginning the survey.]]
+[[Track the distant thermal anomaly detected during landing]]
+[[Follow the faint underground signal that appeared briefly on your scanner after touchdown.]]
